@@ -17,7 +17,7 @@ With TestMu AI (Formerly LambdaTest), you can perform End-to-End (E2E) testing b
 
 ### Prerequisites
 
-- .NET 6 SDK or higher
+- .NET 8 SDK or newer
 - A TestMu AI (Formerly LambdaTest) account with your username and access key
 
 ### Setup
@@ -41,8 +41,8 @@ export LT_ACCESS_KEY="YOUR_ACCESS_KEY"
 **Windows:**
 
 ```bash
-set LT_USERNAME="YOUR_USERNAME"
-set LT_ACCESS_KEY="YOUR_ACCESS_KEY"
+set LT_USERNAME=YOUR_USERNAME
+set LT_ACCESS_KEY=YOUR_ACCESS_KEY
 ```
 
 ### Run tests

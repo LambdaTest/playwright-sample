@@ -69,4 +69,5 @@ module.exports = {
         }
       },
       browsers: ['chromium', 'firefox', 'webkit'],
+      contextOptions: { viewport: { width: 1280, height: 720 } },
 }

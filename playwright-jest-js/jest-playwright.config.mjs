@@ -1,5 +1,6 @@
-const cp = require('child_process');
-const playwrightClientVersion = cp.execSync('npx playwright --version').toString().trim().split(' ')[1];
+import { execSync } from 'node:child_process';
+
+const playwrightClientVersion = execSync('npx playwright --version').toString().trim().split(' ')[1];
 
 const caps_chromium = {
   'browserName': 'pw-chromium', // Browsers allowed: `Chrome`, `MicrosoftEdge`, `pw-chromium`, `pw-firefox` and `pw-webkit`
@@ -56,7 +57,7 @@ const caps_webkit = {
   }
 };
 
-module.exports = {
+export default {
     connectOptions: {
         chromium: {
           wsEndpoint: `wss://cdp.lambdatest.com/playwright?capabilities=${encodeURIComponent(JSON.stringify(caps_chromium))}`

@@ -49,10 +49,10 @@ set LT_ACCESS_KEY=YOUR_ACCESS_KEY
 ### Run tests
 
 ```bash
-npm run test
+npm run single
 ```
 
-This runs `npx playwright test --config=./playwright.config.ts`. The TestMu AI connection is in `lambdatest-setup.ts`; the browser/OS matrix is in `playwright.config.ts`. View results on your TestMu AI dashboard.
+This runs the tests on Chrome (latest) on Windows 11. `npm run test` runs them on every browser and OS in `playwright.config.ts` (165 tests). The TestMu AI connection is in `lambdatest-setup.ts`; the browser/OS matrix is in `playwright.config.ts`. View results on your TestMu AI dashboard.
 
 ### Local testing with TestMu AI Tunnel
 

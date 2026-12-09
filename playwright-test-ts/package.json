@@ -7,7 +7,8 @@
   },
   "description": "Sample project to run playwright tests using playwright runner on LambdaTest platform",
   "scripts": {
-    "test": "npx playwright test --config=./playwright.config.ts"
+    "test": "npx playwright test --config=./playwright.config.ts",
+    "single": "npx playwright test --config=./playwright.config.ts --project=\"chrome:latest:Windows 11@lambdatest\""
   },
   "devDependencies": {
     "@playwright/test": "^1.55.1",
